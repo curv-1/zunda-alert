@@ -1,0 +1,134 @@
+{
+ "enemy1": {
+  "category": "master",
+  "sounds": [
+   "enemy1"
+  ]
+ },
+ "enemy2": {
+  "category": "master",
+  "sounds": [
+   "enemy2"
+  ]
+ },
+ "creeper1": {
+  "category": "master",
+  "sounds": [
+   "creeper1"
+  ]
+ },
+ "creeper2": {
+  "category": "master",
+  "sounds": [
+   "creeper2"
+  ]
+ },
+ "hp1": {
+  "category": "master",
+  "sounds": [
+   "hp1"
+  ]
+ },
+ "hp2": {
+  "category": "master",
+  "sounds": [
+   "hp2"
+  ]
+ },
+ "lava1": {
+  "category": "master",
+  "sounds": [
+   "lava1"
+  ]
+ },
+ "lava2": {
+  "category": "master",
+  "sounds": [
+   "lava2"
+  ]
+ },
+ "fire1": {
+  "category": "master",
+  "sounds": [
+   "fire1"
+  ]
+ },
+ "fire2": {
+  "category": "master",
+  "sounds": [
+   "fire2"
+  ]
+ },
+ "air1": {
+  "category": "master",
+  "sounds": [
+   "air1"
+  ]
+ },
+ "air2": {
+  "category": "master",
+  "sounds": [
+   "air2"
+  ]
+ },
+ "fall1": {
+  "category": "master",
+  "sounds": [
+   "fall1"
+  ]
+ },
+ "fall2": {
+  "category": "master",
+  "sounds": [
+   "fall2"
+  ]
+ },
+ "hunger1": {
+  "category": "master",
+  "sounds": [
+   "hunger1"
+  ]
+ },
+ "hunger2": {
+  "category": "master",
+  "sounds": [
+   "hunger2"
+  ]
+ },
+ "durability1": {
+  "category": "master",
+  "sounds": [
+   "durability1"
+  ]
+ },
+ "durability2": {
+  "category": "master",
+  "sounds": [
+   "durability2"
+  ]
+ },
+ "arrow1": {
+  "category": "master",
+  "sounds": [
+   "arrow1"
+  ]
+ },
+ "arrow2": {
+  "category": "master",
+  "sounds": [
+   "arrow2"
+  ]
+ },
+ "effect1": {
+  "category": "master",
+  "sounds": [
+   "effect1"
+  ]
+ },
+ "effect2": {
+  "category": "master",
+  "sounds": [
+   "effect2"
+  ]
+ }
+}

@@ -1,0 +1,6 @@
+Zunda Alert
+
+Sprites (立ち絵): 坂本アヒル  https://www.pixiv.net/users/12147115
+Voice (音声):     Voiceger (ずんだもん)
+Font:              Jua (SIL Open Font License, assets/dangeralert/font/OFL.txt)
+Fonts (ja, zh):    M PLUS Rounded 1c, ZCOOL KuaiLe (SIL Open Font License)
